@@ -1,0 +1,382 @@
+{
+  "id": "sun-lu-sichu",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@lu_sichu Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_76d8a4c5d235",
+    "display_name": "lu_sichu",
+    "user_id": "@lu_sichu",
+    "description": "Community Archive-derived proof-of-search sun for @lu_sichu.",
+    "document_count": 59688,
+    "word_count": 1126710,
+    "active_days": 1377,
+    "emissions": [
+      "Think",
+      "Don",
+      "Norvid_Studies",
+      "Here",
+      "Know",
+      "Read"
+    ],
+    "generated_at": "2026-06-27T16:29:51.679430+00:00",
+    "color": "#f59e0b",
+    "mass": 13.935
+  },
+  "planets": [
+    {
+      "id": "planet_55a6997e588f",
+      "name": "Think",
+      "summary": "Archive cluster around think: 50820 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "new",
+        "paper",
+        "good",
+        "these"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f0e6107c0eca",
+          "title": "Think receipt from 2025-02-06",
+          "excerpt": "This one weird trick to destroy evolutionary psychology https://t.co/kiw90058Q2",
+          "source_document_id": "1887329892989096242",
+          "timestamp": "2025-02-06T02:38:06+00:00",
+          "url": "https://x.com/lu_sichu/status/1887329892989096242",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, new, paper, good."
+        },
+        {
+          "id": "art_ea4010307928",
+          "title": "Think receipt from 2024-11-20",
+          "excerpt": "THIS has to be the greatest washington post headline ever https://t.co/olmRxcODgj",
+          "source_document_id": "1859383713404260686",
+          "timestamp": "2024-11-20T23:49:57+00:00",
+          "url": "https://x.com/lu_sichu/status/1859383713404260686",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, new, paper, good."
+        },
+        {
+          "id": "art_cce25038cba2",
+          "title": "Think receipt from 2025-02-06",
+          "excerpt": "@gggeeee01 That's not what the point is? The point is that the baby didn't show an instinctive fear of the snake hungry or not",
+          "source_document_id": "1887635812453335107",
+          "timestamp": "2025-02-06T22:53:42+00:00",
+          "url": "https://x.com/lu_sichu/status/1887635812453335107",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, new, paper, good."
+        },
+        {
+          "id": "art_911dd25b30d5",
+          "title": "Think receipt from 2025-02-06",
+          "excerpt": "@picopaco18 I think there are a lot of bad evo psy arguments in the literature but that's does not mean there are no evolutionary forces that shape human psychology",
+          "source_document_id": "1887636160375091341",
+          "timestamp": "2025-02-06T22:55:05+00:00",
+          "url": "https://x.com/lu_sichu/status/1887636160375091341",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, new, paper, good."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_524c126c4fea",
+      "proof_score": 1,
+      "mass": 41.168,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_7a394b03f4f0",
+      "name": "Don",
+      "summary": "Archive cluster around don: 2301 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "want",
+        "things",
+        "actually"
+      ],
+      "artifacts": [
+        {
+          "id": "art_396c01f78591",
+          "title": "Don receipt from 2024-10-02",
+          "excerpt": "@arithmoquine if atoms don't exist and nature is continuous what are the odds of this https://t.co/Zgfv9wt1Nm",
+          "source_document_id": "1841331876377587978",
+          "timestamp": "2024-10-02T04:18:24+00:00",
+          "url": "https://x.com/lu_sichu/status/1841331876377587978",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, things."
+        },
+        {
+          "id": "art_45425d2f97f8",
+          "title": "Don receipt from 2023-12-07",
+          "excerpt": "@primalpoly I feel like this self selection lol. The people with productive labs/research probably don't want admin responsibility and just want to get on with their work",
+          "source_document_id": "1732591911695724902",
+          "timestamp": "2023-12-07T02:44:36+00:00",
+          "url": "https://x.com/lu_sichu/status/1732591911695724902",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, things."
+        },
+        {
+          "id": "art_eb646eb58178",
+          "title": "Don receipt from 2025-03-28",
+          "excerpt": "Can someone steelman the reason why we are still doing alignment stuff? What's the point anymore. It's clear that any progress will made on a timescale of decades that we don't have the room for anymore. We are really just gonna Yolo this evolutionary leap to silicon based…",
+          "source_document_id": "1905430368905240684",
+          "timestamp": "2025-03-28T01:22:55+00:00",
+          "url": "https://x.com/lu_sichu/status/1905430368905240684",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, things."
+        },
+        {
+          "id": "art_24821681f737",
+          "title": "Don receipt from 2025-05-07",
+          "excerpt": "The cognitive elite really don't like losing their specialness huh",
+          "source_document_id": "1920146620210962751",
+          "timestamp": "2025-05-07T16:00:03+00:00",
+          "url": "https://x.com/lu_sichu/status/1920146620210962751",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, things."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_3bd6c7aed7c9",
+      "proof_score": 1,
+      "mass": 33.465,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_8f1e47fb7ee0",
+      "name": "Norvid_Studies",
+      "summary": "Archive cluster around norvid_studies: 2401 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "norvid_studies",
+        "lu_sichu",
+        "read",
+        "good",
+        "yeah"
+      ],
+      "artifacts": [
+        {
+          "id": "art_4579810dc050",
+          "title": "Norvid_Studies receipt from 2024-06-10",
+          "excerpt": "@norvid_studies https://t.co/zSx8RVAjWJ",
+          "source_document_id": "1800019294929232165",
+          "timestamp": "2024-06-10T04:16:57+00:00",
+          "url": "https://x.com/lu_sichu/status/1800019294929232165",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: norvid_studies, lu_sichu, read, good."
+        },
+        {
+          "id": "art_a57fe4ca9fa8",
+          "title": "Norvid_Studies receipt from 2025-04-27",
+          "excerpt": "@norvid_studies Ha do you remember the tenured math professors insisting that everyone can do math it's just stereotypes and bad math teachers",
+          "source_document_id": "1916518893469786488",
+          "timestamp": "2025-04-27T15:44:46+00:00",
+          "url": "https://x.com/lu_sichu/status/1916518893469786488",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: norvid_studies, lu_sichu, read, good."
+        },
+        {
+          "id": "art_93372f6506b1",
+          "title": "Norvid_Studies receipt from 2024-05-10",
+          "excerpt": "@norvid_studies The problem isn't talent allocation but interest allocation",
+          "source_document_id": "1788965274533736715",
+          "timestamp": "2024-05-10T16:12:13+00:00",
+          "url": "https://x.com/lu_sichu/status/1788965274533736715",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: norvid_studies, lu_sichu, read, good."
+        },
+        {
+          "id": "art_d816486ff2f0",
+          "title": "Norvid_Studies receipt from 2024-09-17",
+          "excerpt": "@godoglyness @norvid_studies here is a harder one: https://t.co/EKUI42jv7t",
+          "source_document_id": "1836111357063967143",
+          "timestamp": "2024-09-17T18:33:55+00:00",
+          "url": "https://x.com/lu_sichu/status/1836111357063967143",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: norvid_studies, lu_sichu, read, good."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_c9ceaa7a0025",
+      "proof_score": 1,
+      "mass": 31.797,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_fbb9e818d900",
+      "name": "Here",
+      "summary": "Archive cluster around here: 1722 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "here",
+        "sashagusevposts",
+        "going",
+        "data",
+        "paper"
+      ],
+      "artifacts": [
+        {
+          "id": "art_c01751eb20af",
+          "title": "Here receipt from 2023-12-02",
+          "excerpt": "@tracewoodgrains @BasedBeffJezos kinda of weird that I respect his real life ID much more than his alt ego on here.",
+          "source_document_id": "1730807800874275161",
+          "timestamp": "2023-12-02T04:35:11+00:00",
+          "url": "https://x.com/lu_sichu/status/1730807800874275161",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, sashagusevposts, going, data."
+        },
+        {
+          "id": "art_1262ccee8d61",
+          "title": "Here receipt from 2023-07-19",
+          "excerpt": "if I have to read another dunk on Murray from mathematicians that are at least &gt;3sd in math ability saying wait\" everyone around me can learn math, this one time I taught this kid struggling with analysis\".. the complete lack of self awareness here.",
+          "source_document_id": "1681704925204447241",
+          "timestamp": "2023-07-19T16:37:53+00:00",
+          "url": "https://x.com/lu_sichu/status/1681704925204447241",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, sashagusevposts, going, data."
+        },
+        {
+          "id": "art_238bffefd0e2",
+          "title": "Here receipt from 2022-09-22",
+          "excerpt": "@tao_lin \"At this rate, the majority of American boys will be autistic by 2036, and by around 2045 most children here will be nonverbal.\"  the power of linear extrapolation.",
+          "source_document_id": "1572791483056652291",
+          "timestamp": "2022-09-22T03:34:45+00:00",
+          "url": "https://x.com/lu_sichu/status/1572791483056652291",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, sashagusevposts, going, data."
+        },
+        {
+          "id": "art_d93cc20684a9",
+          "title": "Here receipt from 2025-02-19",
+          "excerpt": "Okay I'm going to devil's advocate here(this is not medical advice) what's the actual scientific evidence this is worse than other forms of managing pain? I understand self harm can go too much and result in really horrible or permanent damage(or death if you are retarded enough) https://t.co/S1yqT8lMtv",
+          "source_document_id": "1892064902807683136",
+          "timestamp": "2025-02-19T04:13:20+00:00",
+          "url": "https://x.com/lu_sichu/status/1892064902807683136",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, sashagusevposts, going, data."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_d782b86dab82",
+      "proof_score": 1,
+      "mass": 32.016,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_22717a93d72e",
+      "name": "Know",
+      "summary": "Archive cluster around know: 1195 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "know",
+        "didn",
+        "things",
+        "actually",
+        "want"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f792d3453711",
+          "title": "Know receipt from 2025-05-22",
+          "excerpt": "@mattecapu The problem is that the schizos also have a subset of creatives and sometimes it's hard to know who is who",
+          "source_document_id": "1925592699647799553",
+          "timestamp": "2025-05-22T16:40:50+00:00",
+          "url": "https://x.com/lu_sichu/status/1925592699647799553",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, didn, things, actually."
+        },
+        {
+          "id": "art_3d8192df5200",
+          "title": "Know receipt from 2024-08-06",
+          "excerpt": "@lymanstoneky I feel like this is sort of predictable from what we know about welfare programs already, there are good ways of giving people grants and also this probably increases net happiness anyway.",
+          "source_document_id": "1820656943163388011",
+          "timestamp": "2024-08-06T03:03:36+00:00",
+          "url": "https://x.com/lu_sichu/status/1820656943163388011",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, didn, things, actually."
+        },
+        {
+          "id": "art_d27c1d17b1b7",
+          "title": "Know receipt from 2023-04-02",
+          "excerpt": "AGI discourse is making me want to quit twitter for a bit. The general competence of everyone is awful and low and this includes a lot of senior people that should know better. On every possible side of this issue. Schizo anons seem to be the ones properly calibrated ironically",
+          "source_document_id": "1642612024830992387",
+          "timestamp": "2023-04-02T19:36:39+00:00",
+          "url": "https://x.com/lu_sichu/status/1642612024830992387",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, didn, things, actually."
+        },
+        {
+          "id": "art_3449d1751b72",
+          "title": "Know receipt from 2023-07-14",
+          "excerpt": "okay so this monetization thing how do I do this. okay i know I will post cute pictures. https://t.co/KdTOBEkxAJ",
+          "source_document_id": "1679683980004581379",
+          "timestamp": "2023-07-14T02:47:22+00:00",
+          "url": "https://x.com/lu_sichu/status/1679683980004581379",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, didn, things, actually."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_7843ea87164a",
+      "proof_score": 1,
+      "mass": 31.136,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_ba1de4904f16",
+      "name": "Read",
+      "summary": "Archive cluster around read: 1249 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "read",
+        "paper",
+        "book",
+        "books",
+        "papers"
+      ],
+      "artifacts": [
+        {
+          "id": "art_91e741a8c7b4",
+          "title": "Read receipt from 2025-02-07",
+          "excerpt": "i have hundreds of people commenting about babies and snakes and i invite you guys to read https://t.co/K71nFL74PB",
+          "source_document_id": "1887873484497256869",
+          "timestamp": "2025-02-07T14:38:08+00:00",
+          "url": "https://x.com/lu_sichu/status/1887873484497256869",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: read, paper, book, books."
+        },
+        {
+          "id": "art_01317357f978",
+          "title": "Read receipt from 2024-12-30",
+          "excerpt": "this is a general pattern if you read older literature, there are indicators that a lot of people knew a lot of things that they mention in footnotes/passing/comments to other people that end up as 100 page papers/phd thesis/award winning results https://t.co/Qv3SrDaa3C",
+          "source_document_id": "1873792328894460184",
+          "timestamp": "2024-12-30T18:04:39+00:00",
+          "url": "https://x.com/lu_sichu/status/1873792328894460184",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: read, paper, book, books."
+        },
+        {
+          "id": "art_73ca04ec5803",
+          "title": "Read receipt from 2025-04-17",
+          "excerpt": "@LinkofSunshine I can't remember where I read this but there was early description of autism in the medical literature that was just a guy who loved tossing balls around and was unerringly accurate(before the invention of basketball)",
+          "source_document_id": "1912662077992317439",
+          "timestamp": "2025-04-17T00:19:09+00:00",
+          "url": "https://x.com/lu_sichu/status/1912662077992317439",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: read, paper, book, books."
+        },
+        {
+          "id": "art_a7aff24ea71f",
+          "title": "Read receipt from 2021-09-30",
+          "excerpt": "@hyperrealH Girl: omg have you done this before. Kant: I read a book about this once.",
+          "source_document_id": "1443589414647566336",
+          "timestamp": "2021-09-30T14:51:51+00:00",
+          "url": "https://x.com/lu_sichu/status/1443589414647566336",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: read, paper, book, books."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_a20ec3ee1983",
+      "proof_score": 1,
+      "mass": 30.923,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
